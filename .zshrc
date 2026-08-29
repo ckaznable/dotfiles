@@ -112,9 +112,9 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
-alias ll="eza -al --icons"
-alias l="eza --icons"
-alias llg="eza -al --icons --git-ignore"
+alias ll="eza -al --icons auto"
+alias l="eza --icons auto"
+alias llg="eza -al --icons auto --git-ignore"
 alias icat="kitten icat"
 alias logout="hyprctl dispatch exit"
 alias ncmpcpp="ncmpcpp -b ~/dotfiles/.config/ncmpcpp/bindings"
