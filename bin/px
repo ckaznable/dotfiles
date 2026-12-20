@@ -1,0 +1,10 @@
+#!/bin/sh
+export http_proxy="http://127.0.0.1:7890"
+export https_proxy="http://127.0.0.1:7890"
+export all_proxy="socks5h://127.0.0.1:7890"
+export HTTP_PROXY="$http_proxy"
+export HTTPS_PROXY="$https_proxy"
+export ALL_PROXY="$all_proxy"
+export no_proxy="localhost,127.0.0.1,::1,100.64.0.0/10,.ts.net,192.168.0.0/16"
+export NO_PROXY="$no_proxy"
+exec "$@"
