@@ -609,6 +609,10 @@ binds {
     // Mod+Shift+N { power-off-monitors; }
 }
 
+environment {
+    SDL_VIDEO_DRIVER "wayland"
+}
+
 include "dms/cursor.kdl"
 include "dms/outputs.kdl"
 
